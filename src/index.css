@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    @apply antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-brand-dark;
+    background: linear-gradient(135deg, #F5F0EB 0%, #FAFAFA 50%, #EFEBE9 100%);
+    background-attachment: fixed;
+  }
+
+  /* Custom Premium Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F5F0EB;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #8D5B4C;
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #5D4037;
+  }
+}
+
+@theme {
+  --color-brand-sky: #A1887F;
+  --color-brand-sky-light: #EFEBE9;
+  --color-brand-pink: #D7CCC8;
+  --color-brand-pink-light: #F5F5F5;
+  --color-brand-nude: #F5F0EB;
+  --color-brand-nude-light: #FAFAFA;
+  --color-brand-lavender: #8D6E63;
+  --color-brand-lavender-light: #5D4037;
+  --color-brand-gold: #A1887F;
+  --color-brand-gold-light: #BCAAA4;
+  --color-brand-dark: #2D1B18;
+  --color-brand-white: #FFFFFF;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-cursive: "Great Vibes", cursive;
+}
+
+@layer utilities {
+  /* Glassmorphism Effects */
+  .glass {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+  }
+
+  .glass-dark {
+    background: rgba(45, 27, 24, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Gradient Backgrounds */
+  .gradient-pink-lavender {
+    background: linear-gradient(135deg, #D7CCC8 0%, #BCAAA4 100%);
+  }
+
+  .gradient-sky-lavender {
+    background: linear-gradient(135deg, #A1887F 0%, #8D6E63 100%);
+  }
+
+  /* Bronze Gradient */
+  .gradient-gold {
+    background: linear-gradient(135deg, #8D5B4C 0%, #A1887F 100%);
+  }
+
+  .gradient-nude {
+    background: linear-gradient(135deg, #F5F0EB 0%, #FAFAFA 100%);
+  }
+
+  /* Gradient Text */
+  .gradient-text-pink {
+    background: linear-gradient(135deg, #8D5B4C, #A1887F);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-gold {
+    background: linear-gradient(135deg, #8D5B4C, #A1887F);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Glow Effects */
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(161, 136, 127, 0.4), 0 0 40px rgba(161, 136, 127, 0.2);
+  }
+
+  .glow-pink {
+    box-shadow: 0 0 20px rgba(188, 170, 164, 0.4), 0 0 40px rgba(188, 170, 164, 0.2);
+  }
+
+  .glow-lavender {
+    box-shadow: 0 0 20px rgba(141, 110, 99, 0.4), 0 0 40px rgba(141, 110, 99, 0.2);
+  }
+
+  /* Floating Shadow */
+  .floating-shadow {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .floating-shadow-lg {
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15), 0 4px 16px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Shimmer Effect */
+  .shimmer-bg {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    background-size: 200% 100%;
+  }
+
+  /* Neumorphism */
+  .neumorphic {
+    background: #F5F0EB;
+    box-shadow: 8px 8px 16px rgba(45, 27, 24, 0.05), -8px -8px 16px rgba(255, 255, 255, 0.8);
+  }
+
+  .neumorphic-inset {
+    background: #F5F0EB;
+    box-shadow: inset 4px 4px 8px rgba(45, 27, 24, 0.05), inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+  }
+
+  /* Smooth Transitions */
+  .transition-smooth {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-smooth-fast {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Hover Lift */
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+}
